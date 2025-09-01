@@ -1,0 +1,26 @@
+# Build output
+target/
+build/
+out/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Spring
+.springBeans
+
+# Node (if any UI sneaks in)
+node_modules/
+
+# Maven/Gradle wrappers cache
+.mvn/wrapper/maven-wrapper.jar
+.gradle/
